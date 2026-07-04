@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arena Brawler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game" width="900" height="600"></canvas>
+    <div id="hud">
+      <div id="hp-bar"><div id="hp-fill"></div></div>
+      <div id="score">SCORE: 0</div>
+      <div id="wave">WAVE 1</div>
+    </div>
+    <div id="dash-cd"><div id="dash-fill"></div></div>
+    <div id="overlay">
+      <h1 id="overlay-title">ARENA BRAWLER</h1>
+      <p id="overlay-text">WASD 移動 / マウス 向き / クリック 攻撃 / Shift ダッシュ</p>
+      <button id="start-btn">START</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

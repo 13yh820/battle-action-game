@@ -1,0 +1,129 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 20%, #1a1a2e 0%, #0a0a12 100%);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #eee;
+}
+
+#game-wrap {
+  position: relative;
+  filter: drop-shadow(0 0 40px rgba(120, 80, 255, 0.25));
+}
+
+canvas {
+  background: #10101c;
+  border: 2px solid #3a2f6b;
+  border-radius: 8px;
+  display: block;
+  cursor: crosshair;
+}
+
+#hud {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  pointer-events: none;
+}
+
+#hp-bar {
+  width: 220px;
+  height: 20px;
+  background: #2a2a3a;
+  border: 2px solid #555;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#hp-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #ff4d4d, #ff8a4d);
+  transition: width 0.15s ease-out;
+}
+
+#score, #wave {
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 6px rgba(0,0,0,0.8);
+}
+
+#wave {
+  margin-left: auto;
+  color: #ffcf5c;
+}
+
+#dash-cd {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  width: 120px;
+  height: 8px;
+  background: #2a2a3a;
+  border: 1px solid #555;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#dash-fill {
+  height: 100%;
+  width: 100%;
+  background: #5cc8ff;
+  transition: width 0.05s linear;
+}
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: rgba(5, 5, 12, 0.88);
+  border-radius: 8px;
+  text-align: center;
+  padding: 20px;
+}
+
+#overlay.hidden {
+  display: none;
+}
+
+#overlay h1 {
+  margin: 0;
+  font-size: 42px;
+  letter-spacing: 4px;
+  color: #ff8a4d;
+  text-shadow: 0 0 20px rgba(255, 138, 77, 0.6);
+}
+
+#overlay p {
+  margin: 0 0 10px 0;
+  color: #bbb;
+}
+
+#start-btn {
+  padding: 12px 32px;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #ff4d4d, #ff8a4d);
+  border: none;
+  border-radius: 6px;
+  color: #1a0a0a;
+  cursor: pointer;
+}
+
+#start-btn:hover {
+  filter: brightness(1.1);
+}
